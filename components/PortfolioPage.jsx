@@ -465,7 +465,7 @@ export default function PortfolioPage() {
             className="flex items-center justify-center"
           >
             <img
-              src="/kwanele Simelane.png"
+              src="/kwanele-simelane.png"
               alt="Kwanele Simelane"
               className="w-full max-w-xs rounded-2xl object-cover shadow-lg md:max-w-sm lg:max-w-md"
             />
