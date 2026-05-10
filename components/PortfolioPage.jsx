@@ -96,22 +96,11 @@ const skills = [
 
 const projects = [
   {
-    title: "Sibeve Group",
-    domain: "sibevegroup",
-    description:
-      "Corporate-ready digital platform focused on credibility, service discovery, and lead generation.",
-    stack: ["Next.js", "Tailwind", "Node API", "SEO"],
-    websiteUrl: "https://sibevegroup.com",
-    demoUrl: "https://sibevegroup.com",
-    previewImage: "/images/project-sibevegroup.png",
-    demoType: "iframe"
-  },
-  {
     title: "Swati Travel and Tours",
     domain: "swatitravelandtours",
     description:
       "Experience-centric travel website with destination storytelling, booking inquiries, and conversion-first UX.",
-    stack: ["React", "Framer Motion", "CMS", "Email Integration"],
+    stack: ["Framer Motion", "CMS", "Email Integration"],
     websiteUrl: "https://swatitravelandtours.com",
     demoUrl: "https://swatitravelandtours.com",
     previewImage: "/images/project-swatitravelandtours.png",
