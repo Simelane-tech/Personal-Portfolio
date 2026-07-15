@@ -116,6 +116,17 @@ const projects = [
     demoUrl: "https://umsebenti.com",
     previewImage: "/images/project-umsebenti.png",
     demoType: "image"
+  },
+  {
+    title: "Bentoks Investment",
+    domain: "bentoks",
+    description:
+      "Promotional and branding website for promotional large format printing service offering",
+    stack: ["HTML", "CSS5", "JAVASCRIPT", "REST API", "Cloud Deployment"],
+    websiteUrl: "https://bentoks.vercel.app",
+    demoUrl: "https://bentoks.vercel.app",
+    previewImage: "/images/project-bentoks.png",
+    demoType: "image"
   }
 ];
 
