@@ -3,7 +3,7 @@
 import { useEffect, useMemo, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import Image from "next/image";
-import heroPhoto from "../public/kwanele-simelane.png";
+
 import {
   ArrowRight,
   Briefcase,
@@ -467,11 +467,12 @@ export default function PortfolioPage() {
             className="flex items-center justify-center"
           >
             <Image
-              src={heroPhoto}
+              src="/kwanele-simelane.png"
               alt="Kwanele Simelane"
               className="w-full max-w-xs rounded-2xl object-cover shadow-lg md:max-w-sm lg:max-w-md"
               priority
-              placeholder="blur"
+              width={500}
+              height={500}
             />
           </motion.div>
         </div>
